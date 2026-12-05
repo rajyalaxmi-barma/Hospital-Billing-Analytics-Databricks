@@ -27,7 +27,6 @@ It contains no real patient data.
 - `pipeline/`: the 4 SQL files (Bronze, Silver, Gold, Data Quality)
 - `docs/`: cleaning rules
 - `images/`: architecture diagram
-- `dashboard/`: Power BI dashboard file
 - `screenshots/`: pipeline graph, data quality result, Gold tables, dashboard pages
 
 ## How to run
